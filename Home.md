@@ -1,5 +1,5 @@
+- [日本でもボタンを押すだけでお気に入り商品が届く「Amazon Dash Button」開始](https://gigazine.net/news/20161205-amazon-dash-button/)
 - [スマホ不要＆ワンプッシュでAmazonのお気に入り商品を注文できる物理ボタン「Dash Button」を使ってみた](https://gigazine.net/news/20161206-amazon-dash-button/)
-- []()
 - []()
 - []()
 - []()
