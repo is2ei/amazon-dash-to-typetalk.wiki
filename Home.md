@@ -2,7 +2,7 @@
 - [日本でもボタンを押すだけでお気に入り商品が届く「Amazon Dash Button」開始](https://gigazine.net/news/20161205-amazon-dash-button/)
 - [スマホ不要＆ワンプッシュでAmazonのお気に入り商品を注文できる物理ボタン「Dash Button」を使ってみた](https://gigazine.net/news/20161206-amazon-dash-button/)
 - [Amazon Dash Buttonをハックしてワンプッシュで宅配ピザを注文したりコーヒーを淹れたりタクシーを呼んだりする改造例まとめ](http://gigazine.net/news/20161209-amazon-dash-button-hack/)
-- []()
+- [Amazon Dash Buttonの仕組みとハック](https://qiita.com/dkawashi/items/e6621c4b712b509c73ec)
 - []()
 - []()
 - []()
